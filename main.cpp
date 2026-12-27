@@ -12,15 +12,12 @@ class MusicPod { // blueprint/layout for the MusicPod
         std::vector<std::string> songs; // vector saves songs here (container for user songs)
 
         // === attributes (The traits of MusicPod) ===
-
-        // Music Pod accesories
         
+        // checks for user location 
         bool gotosettings; 
         bool gotohome;
         bool gotomusic;
-        int userinput;
-
-        // Music Pod Functions  
+        int userinput; 
 
         std::string songinput; // user input song 
         std::string song; // song in user playlist
@@ -29,7 +26,8 @@ class MusicPod { // blueprint/layout for the MusicPod
 
         // === Methods (Things it can do / its uses) ===
 
-            int HomePage() { // User front page (where they first start)
+            // User front page (where they first start)
+            int HomePage() { 
 
                 cout << "Home Page" << endl;
                 cout << "------------------" << endl;
@@ -45,13 +43,12 @@ class MusicPod { // blueprint/layout for the MusicPod
             };
 
             // Add songs
-
-            int Add() { // use to add songs 
+            int Add() {  
 
                 // need while loop?
                 
                 cout << "Enter song title: ";
-                std::cin >> songinput;
+                std::getline(std::cin, songinput); // reads user input with spaces 
 
                 songs.push_back(songinput); // when user inputs song, song will be added at the end of vector 
 
@@ -89,11 +86,13 @@ int main () {
     MusicPod Playlist; // This playlsit has traits of songs and artist, and also has methods/functions of adding songs.
     MusicPod Home; // Home has traits of all bool attributes and methods 
 
-    Home.HomePage();
+    // Home.HomePage();
+
+    Playlist.Add();
+
 
     // use of conditional statements here ? 
      
-
 
     return 0;
 }
