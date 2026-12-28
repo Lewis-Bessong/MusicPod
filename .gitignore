@@ -1,4 +1,6 @@
 
 # ignores all exe files (* sign means for all)
 
-*.exe
+# ignores all out put created files?
+*.exe 
+*.out
