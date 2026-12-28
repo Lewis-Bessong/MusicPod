@@ -83,15 +83,19 @@ int main () {
 
     // Class objects (The use/new data created based on class layout )
 
-    MusicPod Playlist; // This playlsit has traits of songs and artist, and also has methods/functions of adding songs.
+    MusicPod Music; // This playlsit has traits of songs and artist, and also has methods/functions of adding songs.
     MusicPod Home; // Home has traits of all bool attributes and methods 
 
-    // Home.HomePage();
+    Home.HomePage();
 
-    Playlist.Add();
+    if (Home.userinput = 1) {
 
+        Music.Add();
 
-    // use of conditional statements here ? 
+    } else {
+
+        cout << "Coming Soon" << endl;
+    } 
      
 
     return 0;
