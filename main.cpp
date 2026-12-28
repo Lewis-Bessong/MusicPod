@@ -48,7 +48,9 @@ class MusicPod { // blueprint/layout for the MusicPod
                 // need while loop?
                 
                 cout << "Enter song title: ";
-                std::getline(std::cin, songinput); // reads user input with spaces 
+                std::cin >> songinput;
+
+                // std::getline(std::cin, songinput); // reads user input with spaces 
 
                 songs.push_back(songinput); // when user inputs song, song will be added at the end of vector 
 
@@ -88,7 +90,7 @@ int main () {
 
     Home.HomePage();
 
-    if (Home.userinput = 1) {
+    if (Home.userinput == 1) { // the if section of the conditional works only if inside the add() it has normal cin instead of get line
 
         Music.Add();
 
