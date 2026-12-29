@@ -117,6 +117,10 @@ int main() {
 
                 std::cin >> ReplayAdd;
 
+
+                // want to use a safety conditional if user input something other than 1 or 2 
+                if (ReplayAdd =! 1 && ReplayAdd =! 2) {};
+
             } while (ReplayAdd == 1); // what happens if they put 3 or 4?
       
 
