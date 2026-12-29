@@ -13,12 +13,13 @@ class MusicPod { // blueprint/layout for the MusicPod
 
         // === attributes (The traits of MusicPod) ===
         
-        // checks for user location 
+        // obj. Home section 
         bool gotosettings; 
         bool gotohome;
         bool gotomusic;
         int userinput; 
 
+        // obj. Music Section 
         std::string songinput; // user input song 
         std::string song; // song in user playlist
         std::string artist; // artist of song in playlist 
@@ -45,12 +46,15 @@ class MusicPod { // blueprint/layout for the MusicPod
             // Add songs
             int Add() {  
 
-                // need while loop?
-                
-                cout << "Enter song title: ";
-                std::cin >> songinput;
+                // need while loop? 
 
-                // std::getline(std::cin, songinput); // reads user input with spaces 
+                cout << "Enter song title: ";
+                // std::cin >> songinput;
+
+                // clears out any left over input from previous line (like /n)
+                std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n'); // what do the things in the parenthesis mean ?
+
+                std::getline(std::cin, songinput); // reads user input with spaces
 
                 songs.push_back(songinput); // when user inputs song, song will be added at the end of vector 
 
@@ -58,7 +62,7 @@ class MusicPod { // blueprint/layout for the MusicPod
 
                 for (int i = 0; i < songs.size(); i++) { // what does this really mean ? 
 
-                    cout << "- " << songs.at(i) << endl; // goes thru and prints out all elements inside vector
+                    cout << "- '" << songs.at(i) << "'" << endl; // goes thru and prints out all elements inside vector
 
                     // do i need a '/n' here ?
     
@@ -91,7 +95,7 @@ int main () {
     Home.HomePage();
 
     if (Home.userinput == 1) { // the if section of the conditional works only if inside the add() it has normal cin instead of get line
-
+   
         Music.Add();
 
     } else {
