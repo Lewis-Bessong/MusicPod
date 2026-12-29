@@ -14,9 +14,9 @@ class MusicPod { // blueprint/layout for the MusicPod
         // === attributes (The traits of MusicPod) ===
         
         // obj. Home section 
-        bool gotosettings; 
-        bool gotohome;
-        bool gotomusic;
+        bool atsettings; 
+        bool athome;
+        bool atmusic;
         int userinput; 
 
         // obj. Music Section 
@@ -30,6 +30,8 @@ class MusicPod { // blueprint/layout for the MusicPod
             // User front page (where they first start)
             int HomePage() { 
 
+
+
                 cout << "Home Page" << endl;
                 cout << "------------------" << endl;
                 cout << "1. Music\n";
@@ -37,6 +39,7 @@ class MusicPod { // blueprint/layout for the MusicPod
 
                 cout << ": ";
                 std::cin >> userinput;
+
 
                 // conditionals ?
 
@@ -85,23 +88,49 @@ class MusicPod { // blueprint/layout for the MusicPod
 
 
 
-int main () {
+int main() {
 
     // Class objects (The use/new data created based on class layout )
-
     MusicPod Music; // This playlsit has traits of songs and artist, and also has methods/functions of adding songs.
-    MusicPod Home; // Home has traits of all bool attributes and methods 
+    MusicPod Home; // Home has traits of all bool attributes and methods
+    
+    // Main() Variables 
 
-    Home.HomePage();
+    int ReplayAdd; // stores user choice to keep adding songs
 
-    if (Home.userinput == 1) { // the if section of the conditional works only if inside the add() it has normal cin instead of get line
-   
-        Music.Add();
+    // Conditional + Loop code struc 
+    do {
 
-    } else {
+        Home.HomePage();
 
-        cout << "Coming Soon" << endl;
-    } 
+        if (Home.userinput == 1) { // the if section of the conditional works only if inside the add() it has normal cin instead of get line
+
+            
+            do { // first aks user to add music, then ask them if they want to continue adding, then checks if user said yes(1)
+
+                Music.Add();
+
+                cout << "\nContinue?\n";
+                cout << "1. Yes\n";
+                cout << "2. No\n";
+                cout << ": ";
+
+                std::cin >> ReplayAdd;
+
+            } while (ReplayAdd == 1); // what happens if they put 3 or 4?
+      
+
+        } else {
+
+            cout << "Coming Soon" << endl;
+
+            break;
+        }
+
+    } while (true);
+    
+
+    cout << "You are out of the loop." <<endl;
      
 
     return 0;

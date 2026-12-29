@@ -5,9 +5,9 @@
 ### To Do (atleat 2)
 
 1. Expand vector use (What more can i do with it, public vs priv) 
-2. Include conditionals 
+2. Improve object use (Understand how it ties into project)
 3. 
-4. improve object use (Understand how it ties into project) 
+4.  
 
 ### Things I might need/learn
 - classes
