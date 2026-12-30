@@ -137,21 +137,28 @@ int main() {
                         } if (ReplayAdd == 2) { // checks if no 
  
                             // program will automatically go to home 
-                        } 
+                        } if (!(std::cin >> ReplayAdd)) { // non number input
                         
-                        
-                        // else if () { // non number input 
+                            std::cin.clear();
+                            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                            
+                            cout << "ENTER NUMBER!" << endl;
 
+                            continue;
 
-                        //}
+                            // When user inputs a non numeber, it non stops prints out the while loop
+                        }
 
-                    }
+                    } 
 
 
                     /*
                     
                     I want program to ask continue question again
                     if input is different from 1 and 2
+
+                    And if input is a non number, then it'll tell user
+                    to input a number then ask again
 
                     */
                 

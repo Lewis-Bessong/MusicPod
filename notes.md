@@ -8,6 +8,11 @@
 2. Improve object use (Understand how it ties into project)
 3. Add safety conditional for when user inputs wrong input (strings, weird signs, etc)
 4. Create rough draft for new music pod features 
+5. create branchs 
+
+### Could Do better/ potential changes
+- For main() code, could use switch cases instead of if conditionals 
+
 
 ### Things I might need/learn
 - classes
