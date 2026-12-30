@@ -119,6 +119,35 @@ int main() {
 
                     std::cin >> ReplayAdd;
 
+                    if (ReplayAdd != 1 && ReplayAdd != 2) { // Safety Conditional if user inputs outside number range
+
+                        while (ReplayAdd != 1 && ReplayAdd != 2){ // continues to ask if its not 1 and 2 
+
+                            cout << "\nContinue?\n";
+                            cout << "1. Yes\n";
+                            cout << "2. No\n";
+                            cout << ": ";
+
+                            std::cin >> ReplayAdd;                    
+
+                        } if (ReplayAdd == 1) { // checks if yes
+
+                            // program will automatically go back to add music
+
+                        } if (ReplayAdd == 2) { // checks if no 
+ 
+                            // program will automatically go to home 
+                        } 
+                        
+                        
+                        // else if () { // non number input 
+
+
+                        //}
+
+                    }
+
+
                     /*
                     
                     I want program to ask continue question again
