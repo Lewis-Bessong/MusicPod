@@ -119,6 +119,14 @@ int main() {
 
                     std::cin >> ReplayAdd;
 
+                    /*
+                    
+                    I want program to ask continue question again
+                    if input is different from 1 and 2
+
+                    */
+                
+
                 } while (ReplayAdd == 1);
 
                 break;
