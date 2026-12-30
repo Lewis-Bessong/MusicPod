@@ -6,7 +6,7 @@
 
 1. Expand vector use (What more can i do with it, public vs priv) 
 2. Improve object use (Understand how it ties into project)
-3. 
+3. Add safety conditional for when user inputs wrong input (strings, weird signs, etc)
 4.  
 
 ### Things I might need/learn

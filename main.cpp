@@ -97,45 +97,48 @@ int main() {
     // Main() Variables 
 
     int ReplayAdd; // stores user choice to keep adding songs
+ 
+    // === MusicPod Structure/logic ===
 
-    // Conditional + Loop code struc 
-    do {
+    do { // 'Menu Navigation' - Forever runs so user can go back to hoem page  
 
         Home.HomePage();
 
-        if (Home.userinput == 1) { // the if section of the conditional works only if inside the add() it has normal cin instead of get line
+        do { // nested do while loop that controls the user interaction to home page options 
 
-            
-            do { // first aks user to add music, then ask them if they want to continue adding, then checks if user said yes(1)
+            if (Home.userinput == 1) { // Section for adding music
 
-                Music.Add();
+                do { // first adds music and ask if they want to continue before checking to add music again 
 
-                cout << "\nContinue?\n";
-                cout << "1. Yes\n";
-                cout << "2. No\n";
-                cout << ": ";
+                    Music.Add();
 
-                std::cin >> ReplayAdd;
+                    cout << "\nContinue?\n";
+                    cout << "1. Yes\n";
+                    cout << "2. No\n";
+                    cout << ": ";
+
+                    std::cin >> ReplayAdd;
+
+                } while (ReplayAdd == 1);
+
+                break;
+            } if (Home.userinput == 2) { // Settings Section 
+
+                // ghghgh
+
+            } else { // section for invalid input or anything else 
+
+                //ghgh
+            }
 
 
-                // want to use a safety conditional if user input something other than 1 or 2 
-                if (ReplayAdd =! 1 && ReplayAdd =! 2) {};
-
-            } while (ReplayAdd == 1); // what happens if they put 3 or 4?
+        } while (true); 
       
-
-        } else {
-
-            cout << "Coming Soon" << endl;
-
-            break;
-        }
 
     } while (true);
     
 
-    cout << "You are out of the loop." <<endl;
+    cout << "You are out of the loop." <<endl; // to check if user is out of loop 
      
-
     return 0;
 }
