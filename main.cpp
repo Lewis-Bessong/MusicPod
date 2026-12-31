@@ -117,48 +117,27 @@ int main() {
                     cout << "2. No\n";
                     cout << ": ";
 
-                    std::cin >> ReplayAdd;
+                    while (!(std::cin >> ReplayAdd)) { // ask for input here and will continue to do this if its a non number
 
-                    if (ReplayAdd != 1 && ReplayAdd != 2) { // Safety Conditional if user inputs outside number range
+                        std::cin.clear();
+                        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    
+                        cout << "\nENTER NUMBER!" << endl;
 
-                        while (ReplayAdd != 1 && ReplayAdd != 2){ // continues to ask if its not 1 and 2 
+                    } if (ReplayAdd == 1) { // checks if yes 
+                            
+                        // automatically goes back to add
 
-                            cout << "\nContinue?\n";
-                            cout << "1. Yes\n";
-                            cout << "2. No\n";
-                            cout << ": ";
+                    } if (ReplayAdd == 2) { // checks if no 
+                            
+                        // automatically goes to home
 
-                            std::cin >> ReplayAdd;    
+                    } if (ReplayAdd < 1 || ReplayAdd > 2) { // checks if less than 1 or greater than 2 
+                                                                       
+                        cout << "Enter 1 or 2!" << endl;                
 
-                            if (ReplayAdd == 1) { // checks if yes 
-                                                         
-                                break;
-
-                            } if (ReplayAdd == 2) { // checks if no 
-                                
-                                break;
-
-                            } if (ReplayAdd < 1 || ReplayAdd > 2) { // if its less than 1 or greater than 2
-
-                                cout << "Enter 1 or 2!" << endl;
-
-                                continue;    
-
-                            } else if (!(std::cin >> ReplayAdd)) { // non number input
-
-                                std::cin.clear();
-                                std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-
-                                cout << "\nENTER NUMBER!" << endl;
-
-                                continue;
-
-                                // this condition still makes the program bug and repeat
-                            }
-                        }                
-
+                        continue; // should go bac kto while loop?  
                     } 
-
 
                     /*
                     
