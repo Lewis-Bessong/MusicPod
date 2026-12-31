@@ -9,6 +9,7 @@
 3. Add safety conditional for when user inputs wrong input (strings, weird signs, etc)
 4. Create rough draft for new music pod features 
 5. create branchs 
+6. Domodular programming (create seperate files)
 
 ### Could Do better/ potential changes
 - For main() code, could use switch cases instead of if conditionals 

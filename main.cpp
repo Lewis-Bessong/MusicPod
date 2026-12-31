@@ -124,6 +124,13 @@ int main() {
                     
                         cout << "\nENTER NUMBER!" << endl;
 
+                        if (ReplayAdd < 1 || ReplayAdd > 2) { // where do i even put this 
+
+                            cout << " Enter 1 or 2" endl;
+
+
+                        }
+
                     } if (ReplayAdd == 1) { // checks if yes 
                             
                         // automatically goes back to add
@@ -132,25 +139,15 @@ int main() {
                             
                         // automatically goes to home
 
-                    } if (ReplayAdd < 1 || ReplayAdd > 2) { // checks if less than 1 or greater than 2 
-                                                                       
-                        cout << "Enter 1 or 2!" << endl;                
+                    }
 
-                        continue; // should go bac kto while loop?  
-                    } 
+                    // For the do while loop 
+                    if (ReplayAdd == 2) { // goes to home menu
 
-                    /*
-                    
-                    I want program to ask continue question again
-                    if input is different from 1 and 2
+                        break;
+                    }     
 
-                    And if input is a non number, then it'll tell user
-                    to input a number then ask again
-
-                    */
-                
-
-                } while (ReplayAdd == 1);
+                } while (true);
 
                 break;
             } if (Home.userinput == 2) { // Settings Section 
