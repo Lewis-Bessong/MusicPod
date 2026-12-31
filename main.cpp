@@ -100,7 +100,7 @@ int main() {
  
     // === MusicPod Structure/logic ===
 
-    do { // 'Menu Navigation' - Forever runs so user can go back to hoem page  
+    do { // 'Menu Navigation' - Forever runs so user can go back to home page  
 
         Home.HomePage();
 
@@ -128,26 +128,34 @@ int main() {
                             cout << "2. No\n";
                             cout << ": ";
 
-                            std::cin >> ReplayAdd;                    
+                            std::cin >> ReplayAdd;    
 
-                        } if (ReplayAdd == 1) { // checks if yes
+                            if (ReplayAdd == 1) { // checks if yes 
+                                                         
+                                break;
 
-                            // program will automatically go back to add music
+                            } if (ReplayAdd == 2) { // checks if no 
+                                
+                                break;
 
-                        } if (ReplayAdd == 2) { // checks if no 
- 
-                            // program will automatically go to home 
-                        } if (!(std::cin >> ReplayAdd)) { // non number input
-                        
-                            std::cin.clear();
-                            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-                            
-                            cout << "ENTER NUMBER!" << endl;
+                            } if (ReplayAdd < 1 || ReplayAdd > 2) { // if its less than 1 or greater than 2
 
-                            continue;
+                                cout << "Enter 1 or 2!" << endl;
 
-                            // When user inputs a non numeber, it non stops prints out the while loop
-                        }
+                                continue;    
+
+                            } else if (!(std::cin >> ReplayAdd)) { // non number input
+
+                                std::cin.clear();
+                                std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
+                                cout << "\nENTER NUMBER!" << endl;
+
+                                continue;
+
+                                // this condition still makes the program bug and repeat
+                            }
+                        }                
 
                     } 
 
