@@ -9,7 +9,7 @@
 3. 
 4. Create rough draft for new music pod features 
 5. create branchs 
-6. Do modular programming (create seperate files for different functions)
+6. 
 
 ### Could Do better/ potential changes
 - For main() code, could use switch cases instead of if conditionals 
