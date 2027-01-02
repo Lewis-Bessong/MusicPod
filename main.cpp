@@ -108,6 +108,7 @@ int main() {
 
             if (Home.userinput == 1) { // Section for adding music
 
+
                 do { // first adds music and ask if they want to continue before checking to add music again 
 
                     Music.Add();
@@ -122,14 +123,8 @@ int main() {
                         std::cin.clear();
                         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
                     
-                        cout << "\nENTER NUMBER!" << endl;
-
-                        if (ReplayAdd < 1 || ReplayAdd > 2) { // where do i even put this 
-
-                            cout << " Enter 1 or 2" endl;
-
-
-                        }
+                        cout << "\nENTER NUMBER!" << endl;   
+                      
 
                     } if (ReplayAdd == 1) { // checks if yes 
                             
@@ -139,13 +134,24 @@ int main() {
                             
                         // automatically goes to home
 
+                    } if (ReplayAdd < 1 || ReplayAdd > 2) { // checks if a number thats not 1 or 2
+                        
+                        cout << "Enter 1 or 2" << endl;
+
+                        cout << "\nContinue?\n";
+                        cout << "1. Yes\n";
+                        cout << "2. No\n";
+                        cout << ": ";
+
+                        std::cin >> ReplayAdd; // The input logic above applys to here aswell
+
                     }
 
                     // For the do while loop 
                     if (ReplayAdd == 2) { // goes to home menu
 
                         break;
-                    }     
+                    }      
 
                 } while (true);
 
